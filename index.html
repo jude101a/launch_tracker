@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RealKudu — 45-Day Launch Log</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header class="titleblock">
+  <div class="titleblock__inner">
+    <div class="titleblock__id">
+      <span class="tb-label">PROJECT</span>
+      <span class="tb-value">REALKUDU — BACKEND + APP RELEASE</span>
+    </div>
+    <div class="titleblock__row">
+      <div class="tb-cell">
+        <span class="tb-label">Drawn from</span>
+        <span class="tb-value" id="start-date">—</span>
+      </div>
+      <div class="tb-cell">
+        <span class="tb-label">Target handover</span>
+        <span class="tb-value" id="launch-date">—</span>
+      </div>
+      <div class="tb-cell tb-cell--countdown">
+        <span class="tb-label">Days to handover</span>
+        <span class="tb-value tb-countdown" id="countdown">—</span>
+      </div>
+      <div class="tb-cell">
+        <span class="tb-label">Sheet</span>
+        <span class="tb-value">LOG 01–45</span>
+      </div>
+    </div>
+    <div class="progress-track" role="progressbar" aria-label="Overall task completion" aria-valuemin="0" aria-valuemax="100" id="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+      <span class="progress-label" id="progress-label">0% logged complete</span>
+    </div>
+  </div>
+</header>
+
+<nav class="phase-strip" id="phase-strip" aria-label="Filter by phase"></nav>
+
+<main class="log" id="log"></main>
+
+<footer class="sitefooter">
+  <p>RealKudu Launch Log — generated from a repo audit. Task state is saved to this browser only.</p>
+  <button id="reset-btn" class="reset-btn" type="button">Reset all checkmarks</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
